@@ -1,0 +1,7 @@
+{
+  "app": "Pulsara",
+  "version": "0.1.0-pwa",
+  "channel": "pwa",
+  "pwaUrl": "https://alexscalog.github.io/pulsara-releases/",
+  "apkUrl": null
+}
