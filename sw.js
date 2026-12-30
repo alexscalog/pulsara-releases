@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pulsara-shell-v2';
+const CACHE_NAME = 'pulsara-shell-v3';
 const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './pulsara-icon.svg'];
 
 self.addEventListener('install', (event) => {

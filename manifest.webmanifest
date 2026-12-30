@@ -1,13 +1,13 @@
 {
   "name": "Pulsara — Tu ritmo, todo en orden",
   "short_name": "Pulsara",
-  "description": "App integral para jóvenes adultos: actividad física, estudios, salud integral, finanzas y salidas en un solo lugar.",
+  "description": "Actividad física, estudios, salud integral, finanzas personales y salidas en un solo lugar.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#061822",
-  "theme_color": "#061822",
+  "background_color": "#071923",
+  "theme_color": "#071923",
   "lang": "es-AR",
   "categories": ["lifestyle", "health", "fitness", "productivity", "finance"],
   "icons": [
