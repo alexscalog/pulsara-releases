@@ -1,7 +1,7 @@
 {
   "app": "Pulsara",
   "version": "0.3.1-pwa",
-  "channel": "pwa",
-  "pwaUrl": "https://alexscalog.github.io/pulsara-releases/",
+  "channel": "firebase-hosting",
+  "pwaUrl": "https://pulsara-app-f5b28.web.app/",
   "apkUrl": null
 }
